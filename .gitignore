@@ -1,0 +1,24 @@
+# Data Lockers
+Locker1/
+Locker2/
+locker1/
+locker2/
+
+# Generated Reports & Output CSVs
+reports/
+ts130_diff_reports/
+unmatched_*_files.csv
+*.csv
+
+# Python & Temporary Files
+__pycache__/
+*.py[cod]
+tmp/
+.venv/
+venv/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
